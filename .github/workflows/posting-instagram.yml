@@ -1,0 +1,45 @@
+name: Posting Instagram terjadwal
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # setiap 15 menit (GitHub bisa terlambat beberapa menit)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "uji = hanya cek, cek-token = cek token Meta, posting = posting yang jatuh tempo"
+        required: true
+        default: "uji"
+        type: choice
+        options: [uji, cek-token, posting]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: posting-instagram
+  cancel-in-progress: false
+
+jobs:
+  posting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Jalankan penjadwal
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main
+          MODE: ${{ github.event_name == 'schedule' && 'posting' || inputs.mode }}
+        run: python jadwal.py
+      - name: Simpan status antrean
+        if: always()
+        run: |
+          if ! git diff --quiet antrean.json; then
+            git config user.name "asoekama-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add antrean.json
+            git commit -m "Perbarui status antrean Instagram"
+            git push
+          fi

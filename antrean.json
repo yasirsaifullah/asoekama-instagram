@@ -1,0 +1,59 @@
+[
+  {
+    "id": "01-perkenalan",
+    "waktu": "2026-11-30T19:30:00+07:00",
+    "jenis": "carousel",
+    "disetujui": false,
+    "status": "terjadwal",
+    "caption": "Jasa pembuatan website, toko online, dan logo untuk UMKM. Itulah yang dikerjakan Asoekama Inovasi Grup setiap hari.\n\nKami bekerja dengan tiga prinsip yang juga ada di logo kami. Segitiga untuk fondasi: brand dan website yang dibangun rapi dari awal. Lingkaran untuk jaringan: membantu usaha Anda ditemukan lebih banyak pembeli. Kotak untuk kerja sama: Anda paham usahanya, kami yang mengurus urusan teknis, termasuk setelah website jadi.\n\nDi akun ini kami akan berbagi tips digital untuk pemilik usaha dengan bahasa yang mudah dipahami. Kalau ada pertanyaan, tombol WhatsApp ada di profil.\n\n#umkmindonesia #jasawebsite #tokoonline #asoekama",
+    "media": [
+      "01-perkenalan_1.jpg",
+      "01-perkenalan_2.jpg",
+      "01-perkenalan_3.jpg",
+      "01-perkenalan_4.jpg",
+      "01-perkenalan_5.jpg"
+    ],
+    "alt_text": "Carousel perkenalan Asoekama dengan bentuk segitiga, lingkaran, dan kotak yang mewakili prinsip fondasi, jaringan, dan kerja sama."
+  },
+  {
+    "id": "02-reels-sebelum-transfer",
+    "waktu": "2026-12-02T19:30:00+07:00",
+    "jenis": "reels",
+    "disetujui": false,
+    "status": "menunggu_video",
+    "caption": "Website untuk UMKM membantu calon pembeli percaya sebelum transfer. Banyak pembeli baru mengetik nama usaha di Google dulu, dan yang mereka temukan di sana ikut menentukan jadi beli atau tidak.\n\nCoba ketik nama usaha Anda di Google hari ini. Tulis di komentar apa yang muncul, nanti kami bantu lihat.\n\n#umkmindonesia #jasawebsite #websiteumkm #asoekama",
+    "sampul": "02-reels-sebelum-transfer_sampul.jpg",
+    "video": "02-reels-sebelum-transfer.mp4",
+    "catatan": "Rekam video sesuai naskah, simpan sebagai media/02-reels-sebelum-transfer.mp4 (MP4, H.264, 9:16), lalu ubah status menjadi terjadwal."
+  },
+  {
+    "id": "03-lima-tanda",
+    "waktu": "2026-12-04T19:30:00+07:00",
+    "jenis": "carousel",
+    "disetujui": false,
+    "status": "terjadwal",
+    "caption": "Kapan UMKM perlu website? Lima tanda ini paling sering kami temui pada pemilik usaha yang akhirnya memutuskan membuat website sendiri.\n\nKalau dua tanda atau lebih terasa akrab, website bisa membantu menjawab pertanyaan pembeli, tampil di Google, dan membuat usaha Anda terlihat lebih siap.\n\nSimpan posting ini untuk dicek lagi nanti, dan kirim ke teman yang usahanya sedang berkembang.\n\n#umkmindonesia #jasawebsite #umkmnaikkelas #asoekama",
+    "media": [
+      "03-lima-tanda_1.jpg",
+      "03-lima-tanda_2.jpg",
+      "03-lima-tanda_3.jpg",
+      "03-lima-tanda_4.jpg",
+      "03-lima-tanda_5.jpg",
+      "03-lima-tanda_6.jpg",
+      "03-lima-tanda_7.jpg"
+    ],
+    "alt_text": "Carousel 7 slide berisi lima tanda usaha sudah butuh website: pertanyaan berulang, tidak muncul di Google, diminta profil perusahaan, katalog hanya di chat, dan pembeli baru lama percaya."
+  },
+  {
+    "id": "04-text-post",
+    "waktu": "2026-12-07T19:30:00+07:00",
+    "jenis": "gambar",
+    "disetujui": false,
+    "status": "terjadwal",
+    "caption": "Website UMKM sering jadi penentu saat pembeli membandingkan dua usaha yang mirip. Kualitas produk Anda mungkin lebih baik, tetapi pembeli hanya bisa menilai dari apa yang mereka lihat di layar: foto, informasi, dan kesan pertama.\n\nPernah kehilangan pembeli karena hal seperti ini? Ceritakan di komentar.\n\n#umkmindonesia #websiteumkm #jasawebsite #asoekama",
+    "media": [
+      "04-text-post.jpg"
+    ],
+    "alt_text": "Kartu teks Asoekama: Produk UMKM yang bagus sering kalah di Google oleh pesaing yang websitenya lebih rapi."
+  }
+]
