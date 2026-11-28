@@ -1,5 +1,7 @@
 # Posting Otomatis Instagram @asoekama (API Meta)
 
+> **Status 28 Nov 2026: belum aktif.** Aplikasi Meta "Asoekama Penjadwal Konten" sudah dibuat, tetapi token belum bisa dibuat. Penyebabnya, @asoekama terdaftar di portofolio bisnis lain yang dibatasi Meta. Untuk sementara, posting dijadwalkan manual lewat fitur jadwal di aplikasi Instagram. Begitu kepemilikan @asoekama beres, ikuti `PANDUAN-TOKEN-META.md` (pakai token System User + variabel `IG_USER_ID`).
+
 Sistem ini memposting konten Instagram yang **sudah disetujui Direktur** secara otomatis pada jam yang ditentukan. Caranya lewat **Instagram API resmi dari Meta** dan **GitHub Actions** (gratis, tetap berjalan walau Mac mati).
 
 ## Cara kerja singkat
