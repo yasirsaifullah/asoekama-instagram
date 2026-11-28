@@ -148,6 +148,9 @@ def main():
     if mode == "uji":
         log(f"MODE UJI: {len(jatuh_tempo)} posting jatuh tempo, tidak ada yang diposting.")
         return
+    if mode == "posting" and not jatuh_tempo:
+        log("Tidak ada posting yang jatuh tempo saat ini.")
+        return
 
     token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
     if not token:
