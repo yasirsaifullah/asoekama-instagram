@@ -8,7 +8,8 @@ Cara kerja:
 - Setelah berhasil, status diubah menjadi "terposting" beserta ID dan waktunya.
 
 Variabel lingkungan:
-  IG_ACCESS_TOKEN   token akses Instagram (disimpan di GitHub Secrets, jangan ditulis di file)
+  IG_ACCESS_TOKEN   token akses (disimpan di GitHub Secrets, jangan ditulis di file)
+  IG_USER_ID        ID akun Instagram @asoekama (untuk token System User / graph.facebook.com)
   MEDIA_BASE_URL    alamat publik folder media, misalnya https://raw.githubusercontent.com/<pemilik>/<repo>/main
   MODE              "uji" (default, tidak memposting), "cek-token", atau "posting"
 
@@ -18,7 +19,10 @@ import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-API = "https://graph.instagram.com/v23.0"
+# Token System User (Unified Login, tidak kedaluwarsa) memakai graph.facebook.com + IG_USER_ID.
+# Token Instagram Login (60 hari) memakai graph.instagram.com dan /me.
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
+API = "https://graph.facebook.com/v23.0" if IG_USER_ID else "https://graph.instagram.com/v23.0"
 ROOT = Path(__file__).resolve().parent
 ANTREAN = ROOT / "antrean.json"
 WIB = timezone(timedelta(hours=7))
@@ -156,8 +160,12 @@ def main():
     if not token:
         log("IG_ACCESS_TOKEN belum diisi. Berhenti.")
         sys.exit(1)
-    me = call("GET", "me", {"fields": "user_id,username"}, token)
-    ig_id, username = me["user_id"], me.get("username")
+    if IG_USER_ID:
+        me = call("GET", IG_USER_ID, {"fields": "id,username"}, token)
+        ig_id, username = me["id"], me.get("username")
+    else:
+        me = call("GET", "me", {"fields": "user_id,username"}, token)
+        ig_id, username = me["user_id"], me.get("username")
     log(f"Token valid untuk akun @{username}")
     if username and username.lower() != "asoekama":
         log("Token BUKAN milik @asoekama. Berhenti demi keamanan.")
